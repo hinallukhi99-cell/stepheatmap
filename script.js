@@ -11,7 +11,7 @@ if (prefersReducedMotion.matches || !("IntersectionObserver" in window)) {
           entry.target.classList.add("is-visible");
           observer.unobserve(entry.target);
         }
-        d
+        
       });
     },
     {

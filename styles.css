@@ -323,7 +323,8 @@ h3 {
 .feature-section,
 .preview-section,
 .steps-section,
-.faq-section {
+.faq-section,
+.legal-card {
   margin-bottom: 88px;
 }
 
@@ -507,6 +508,76 @@ h3 {
   margin: 14px 0 0;
 }
 
+.legal-shell {
+  max-width: 980px;
+}
+
+.legal-main {
+  padding: 54px 0 28px;
+}
+
+.legal-hero,
+.legal-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--panel);
+  backdrop-filter: blur(18px);
+}
+
+.legal-hero {
+  padding: 34px 30px;
+  margin-bottom: 24px;
+}
+
+.legal-hero h1 {
+  max-width: none;
+}
+
+.legal-meta,
+.legal-agreement,
+.legal-card p,
+.legal-card li {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.legal-meta {
+  margin-bottom: 10px;
+}
+
+.legal-agreement {
+  margin-bottom: 0;
+}
+
+.legal-card {
+  padding: 30px;
+}
+
+.legal-card h2 {
+  max-width: none;
+  margin-bottom: 16px;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.legal-card h3 {
+  margin-top: 24px;
+}
+
+.legal-card ul {
+  margin: 0 0 0 20px;
+  padding: 0;
+}
+
+.legal-card li + li {
+  margin-top: 8px;
+}
+
+.text-link {
+  color: var(--accent-2);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .site-footer {
   border-radius: 32px;
 }
@@ -660,8 +731,19 @@ h3 {
   .faq-item,
   .quote-panel,
   .final-cta,
-  .customization-band {
+  .customization-band,
+  .legal-hero,
+  .legal-card {
     border-radius: 28px;
+  }
+
+  .legal-main {
+    padding-top: 40px;
+  }
+
+  .legal-hero,
+  .legal-card {
+    padding: 24px 20px;
   }
 
   .mobile-cta {
